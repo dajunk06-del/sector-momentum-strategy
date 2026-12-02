@@ -1,3 +1,4 @@
 signal_month,holdings,next_month,strategy_return,spy_return,excess_return
 2026-09,XLE XLK XLV,2026-10,0.0511,-0.0091,0.0601
-2026-10,XLE XLV XLB,2026-11,,,
+2026-10,XLE XLV XLB,2026-11,-0.0457,-0.0302,-0.0155
+2026-11,XLE XLV XLP,2026-12,,,

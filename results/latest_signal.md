@@ -1,23 +1,23 @@
-# Momentum signal for November 2026
+# Momentum signal for December 2026
 
-Based on prices at the October 2026 close.
+Based on prices at the November 2026 close.
 
-**Hold (one-third each):** XLE (Energy), XLV (Health Care), XLB (Materials)
+**Hold (one-third each):** XLE (Energy), XLV (Health Care), XLP (Consumer Staples)
 
-**Changes from last month:** sell XLK; buy XLB
+**Changes from last month:** sell XLB; buy XLP
 
 | Rank | ETF | Sector | 12-month return |
 | --- | --- | --- | --- |
-| 1 | XLE | Energy | +63.4% |
-| 2 | XLV | Health Care | +30.3% |
-| 3 | XLB | Materials | +25.3% |
-| 4 | XLP | Consumer Staples | +20.4% |
-| 5 | XLK | Technology | +20.0% |
-| 6 | XLF | Financials | +9.6% |
-| 7 | XLI | Industrials | +9.2% |
-| 8 | XLU | Utilities | +0.3% |
-| 9 | XLY | Consumer Discretionary | -3.0% |
+| 1 | XLE | Energy | +41.5% |
+| 2 | XLV | Health Care | +18.2% |
+| 3 | XLP | Consumer Staples | +18.1% |
+| 4 | XLB | Materials | +18.1% |
+| 5 | XLK | Technology | +13.7% |
+| 6 | XLI | Industrials | +9.9% |
+| 7 | XLY | Consumer Discretionary | +2.6% |
+| 8 | XLU | Utilities | -1.1% |
+| 9 | XLF | Financials | +nan% |
 
-**Live track record (1 month):** strategy +5.1% vs. SPY -0.9%
+**Live track record (2 months):** strategy +0.3% vs. SPY -3.9%
 
 _Educational project, not investment advice._
